@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="One hub for Barani's GitHub workflows, repos and live apps built with Muse." />
+  <title>Muse Workflows Hub — Barani Dharan S</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">🐶 luffy · chief of staff</p>
+      <h1>Muse Workflows Hub</h1>
+      <p class="subtitle">One URL for everything we build — GitHub workflows, repos and live apps. New builds get added here.</p>
+      <div class="stats" id="stats" aria-label="Hub statistics"></div>
+      <div class="toolbar">
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input id="search" type="search" placeholder="Search projects, e.g. job, expense, memory…" autocomplete="off" />
+        </label>
+        <select id="typeFilter" aria-label="Filter by link type">
+          <option value="all">All link types</option>
+          <option value="live">Has live app</option>
+          <option value="actions">Has Actions</option>
+          <option value="repo">Has repo</option>
+          <option value="custom">My added links</option>
+        </select>
+        <button id="toggleAdd" class="btn btn-primary" type="button">+ Add link</button>
+      </div>
+      <nav class="chips" id="categoryChips" aria-label="Filter by category"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="addPanel" class="panel" hidden>
+      <h2>Add a future build</h2>
+      <p class="muted">Saved in this browser only (localStorage). For permanent sharing, add it to <code>DEFAULT_PROJECTS</code> in <code>app.js</code> and redeploy.</p>
+      <form id="addForm">
+        <label>Name<input name="name" required maxlength="80" placeholder="e.g. Grocery Price Hunter" /></label>
+        <label>URL<input name="url" required type="url" placeholder="https://…" /></label>
+        <label>Category
+          <select name="category">
+            <option>Job Search</option><option>Money</option><option>Study</option>
+            <option>AI / Memory</option><option>Portfolio</option><option>Other</option>
+          </select>
+        </label>
+        <label>Description<input name="description" maxlength="180" placeholder="What does it do?" /></label>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Save link</button>
+          <button class="btn" type="button" id="exportBtn">Export my links (JSON)</button>
+          <label class="btn file-btn">Import JSON<input id="importFile" type="file" accept="application/json" hidden /></label>
+        </div>
+      </form>
+    </section>
+
+    <p id="resultCount" class="muted" role="status"></p>
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <section id="empty" class="empty" hidden>
+      <h2>Nothing matches</h2>
+      <p>Try another search, or clear the category filter.</p>
+      <button class="btn" id="clearFilters" type="button">Clear filters</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Barani Dharan S · Bengaluru · Java Backend · <a href="https://github.com/Barani-Dharan-S" target="_blank" rel="noopener">github.com/Barani-Dharan-S</a></p>
+    <p class="muted">Private repos (java-job-alert, unified-memory) need GitHub sign-in. No secrets are stored in this page.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
