@@ -39,6 +39,22 @@ const DEFAULT_PROJECTS = [
     description: "Profile README — Java Backend Developer, TCS BaNCS enterprise banking, Spring Boot stack and featured projects.",
     status: "● Live profile",
     links: { live: GH, repo: GH + "/Barani-Dharan-S" } },
+  { name: "Muse Workflows Hub", icon: "🗂️", category: "AI / Memory",
+    description: "This hub — one URL for all GitHub workflows, repos and live apps. Future builds get added here.",
+    status: "● Live on GitHub Pages",
+    links: { live: "https://barani-dharan-s.github.io/muse-workflows-hub/", repo: GH + "/muse-workflows-hub", actions: GH + "/muse-workflows-hub/actions" } },
+  { name: "QuizApp Monolithic", icon: "❓", category: "Study",
+    description: "Quiz application — list of quizzes with score validation (Java backend).",
+    status: "Repo only · backend, no live UI yet",
+    links: { repo: GH + "/QuizApp-Monolithic", actions: GH + "/QuizApp-Monolithic/actions" } },
+  { name: "Project Pinterest", icon: "📌", category: "Portfolio",
+    description: "AI-powered Pinterest automation platform with Spring Boot backend and Vite React frontend.",
+    status: "Repo only · full-stack, needs backend hosting for live",
+    links: { repo: GH + "/project-pinterest", actions: GH + "/project-pinterest/actions" } },
+  { name: "E-Commerce Website", icon: "🛒", category: "Portfolio",
+    description: "E-commerce website built from scratch using pure React.",
+    status: "Repo only",
+    links: { repo: GH + "/E--Commerce-website", actions: GH + "/E--Commerce-website/actions" } },
 ];
 
 const STORAGE_KEY = "muse_workflows_hub_custom_links_v1";
